@@ -1,0 +1,398 @@
+
+body
+{
+    margin:0;
+    padding:0;
+    width:100vw;
+    height:100%;
+    box-sizing:border-box;
+    font-family: AvenirNextLTW01-Regular,Helvetica Neue,Arial,Verdana,sans-serif;
+    background-color:rgb(255, 255, 255);
+    overflow-x:hidden;
+    /* border:5px solid green; */
+}
+/* First Section (homepage) CSS styles */
+
+#homePage_div
+{
+    position:relative;
+}
+#homePage_img img
+{
+    width:150%;
+    height:700px;
+}
+#homePage_content
+{
+    text-align:center;
+    color:white;
+    position:absolute;
+    bottom:120px;
+    left:100px;
+    line-height:50px;
+}
+#homePage_header
+{
+    font-size: 34px;
+    letter-spacing:2px;
+    font-weight:800;
+}
+#homePage_desc
+{
+    font-size:22px;
+    letter-spacing:2px;
+    font-weight:500;
+}
+#homePage_readmore
+{
+    font-size:12px;
+    width:110px;
+    height:45px;
+    margin:0 auto;
+    margin-top:20px;
+    border:1px solid white;
+    cursor:pointer;
+}
+#homePage_readmore:hover
+{
+    background-color:white;
+    color:black;
+}
+
+/* second section (master)  CSS styles */
+
+#master_div
+{
+    position:relative;
+    color:white;
+}
+#master_img img
+{
+    padding-top:5px;
+    width:150%;
+    height:700px;
+    position:relative;
+    right:250px;
+}
+#master_submit
+{
+    font-size:12px;
+    border:1px solid white;
+    width:100px;
+    text-align:center;
+    padding:15px;
+    position:absolute;
+    bottom:50px;
+    left:40%;
+    cursor:pointer;
+}
+#master_submit:hover
+{
+    background-color:white;
+    color:black;
+}
+
+/* Third Section (XCD) CSS Styles */
+
+#xcDhomePage_div
+{
+    position:relative;
+}
+#xcDhomePage_img img
+{
+    padding-top:5px;
+    width:150%;
+    height:750px;
+    position:relative;
+    right:250px;
+}
+#xcDhomePage_content
+{
+    text-align:center;
+    color:white;
+    position:absolute;
+    bottom:50px;
+    left:400px;
+    line-height:40px;
+}
+#xcDhomePage_header
+{
+    font-size: 34px;
+    letter-spacing:2px;
+    font-weight:800;
+}
+#xcDhomePage_desc
+{
+    font-size:22px;
+    letter-spacing:2px;
+    font-weight:500;
+    margin-top:10px;
+}
+#xcDhomePage_readmore
+{
+    font-size:12px;
+    width:110px;
+    height:45px;
+    margin:0 auto;
+    margin-top:20px;
+    border:1px solid white;
+    cursor:pointer;
+}
+#xcDhomePage_readmore:hover
+{
+    background-color:white;
+    color:black;
+}
+
+/* Third Section (X2D) CSS Styles */
+
+#x2DhomePage_div
+{
+    position:relative;
+}
+#x2DhomePage_img img
+{
+    padding-top:5px;
+    width:150%;
+    height:750px;
+    position:relative;
+    right:250px;
+}
+#x2DhomePage_content
+{
+    text-align:center;
+    color:white;
+    position:absolute;
+    bottom:50px;
+    left:400px;
+    line-height:40px;
+}
+#x2DhomePage_header
+{
+    font-size: 34px;
+    letter-spacing:2px;
+    font-weight:800;
+}
+#x2DhomePage_desc
+{
+    font-size:22px;
+    letter-spacing:2px;
+    font-weight:500;
+    margin-top:10px;
+}
+#x2Dhomepage_readmore
+{
+    font-size:12px;
+    display:flex;
+    gap:10px;
+}
+#x2Dhomepage_readmore div
+{
+    border:1px solid white;
+    width:210px;
+    height:45px;
+    margin-top:20px;
+    cursor:pointer;
+}
+#x2Dhomepage_readmore div:hover
+{
+    background-color:white;
+    color:black;
+}
+
+/* Features Section CSS styles */
+
+#main_features
+{
+    padding-top:5px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:5px;
+    width:99%;
+    margin:0 auto;
+}
+#main_features img
+{
+    width:100%;
+}
+#earth_awakness_main,#earth_enlighten_main,#earth_iconic_main,#earth_herions_main
+{
+    position:relative;
+}
+#earth_awakness_main,#earth_iconic_main
+{
+    margin-right:2px;
+}
+#earth_enlighten_main,#earth_herions_main
+{
+   margin-left:2px;
+}
+#earth_awaknessContents,#earth_enlightenContents
+{
+    text-align:center;
+    color:white;
+    position:absolute;
+    line-height:40px;
+    bottom:60px;
+    left:25%;
+}
+#earth_awaknessHeader,#earth_enlightenHeader,#earth_iconicHeader,#earth_heroinsHeader
+{
+    font-size: 28px;
+    letter-spacing:2px;
+    font-weight:800;
+}
+#earth_awaknessDesc,#earth_enlightenDesc,#earth_iconicDesc,#earth_heroinsDesc
+{
+    font-size:20px;
+    letter-spacing:2px;
+    font-weight:500;
+    margin-top:10px;
+}
+#earth_awaknessReadmore
+{
+    font-size:12px;
+    display:flex;
+    gap:15px;
+}
+#earth_awaknessReadmore div
+{
+    border:1px solid white;
+    width:140px;
+    height:40px;
+    margin-top:20px;
+    cursor:pointer;
+}
+#earth_awaknessReadmore div:hover
+{
+    background-color:white;
+    color:black;
+}
+#earth_enlightenReadmore
+{
+    font-size:12px;
+    width:180px;
+    height:40px;
+    margin:0 auto;
+    margin-top:20px;
+    border:1px solid white;
+    cursor:pointer;
+}
+#earth_enlightenReadmore:hover
+{
+    background-color:white;
+    color:black;
+}
+#earth_iconicContents
+{
+    text-align:center;
+    color:white;
+    position:absolute;
+    line-height:40px;
+    bottom:60px;
+    left:10%;
+}
+#earth_heroinsContents
+{
+    text-align:center;
+    color:white;
+    position:absolute;
+    line-height:40px;
+    bottom:60px;
+    left:15%;
+}
+#earth_iconicReadmore,#earth_heroinsReadmore
+{
+    font-size:12px;
+    width:110px;
+    height:40px;
+    margin:0 auto;
+    margin-top:20px;
+    border:1px solid white;
+    cursor:pointer;
+}
+#earth_iconicReadmore:hover,#earth_heroinsReadmore:hover
+{
+    background-color:white;
+    color:black;
+}
+@media screen and (min-width:0px) and (max-width:950px) {
+     
+    #mob_div5{display:none;}
+    #homePage_img img
+    {
+        max-width:100%;
+        height:350px;
+    }
+    #homePage_content
+    {
+        bottom:20px;
+        left:10%;
+    }
+    #homePage_header,#xcDhomePage_header,#xcDhomePage_header,#x2DhomePage_header
+    {
+        font-size: 28px;
+        letter-spacing:2px;
+        font-weight:600;
+    }
+    #homePage_desc,#xcDhomePage_desc,#x2DhomePage_desc
+    {
+        font-size:16px;
+        letter-spacing:0px;
+        font-weight:500;
+    }
+    #homePage_readmore
+    {
+        height:30px;
+        padding-bottom:20px;
+    }
+   
+    #master_img img,#xcDhomePage_img img,#x2DhomePage_img img
+    {
+        width:100vw;
+        height:300px;
+        position:static;
+    }
+    #master_submit
+    {
+        bottom:20px;
+        left:30%;
+    }
+    #xcDhomePage_content
+    {
+        text-align:center;
+        color:white;
+        position:absolute;
+        bottom:20px;
+        left:10%;
+        line-height:40px;
+    }
+    #x2Dhomepage_readmore
+    {
+        display:block;
+    }
+    #x2DhomePage_content
+    {
+        bottom:20px;
+        left:20%;
+        line-height:40px;
+    }
+    #earth_awaknessContents
+    {
+        left:10%;
+    }
+    #earth_enlightenContents
+    {
+        left:10%;
+    }
+    #earth_heroinsContents
+    {
+        line-height:40px;
+        bottom:20px;
+        left:5%;
+    }
+    #main_features
+    {
+        grid-template-columns:repeat(1,1fr);
+    }
+}

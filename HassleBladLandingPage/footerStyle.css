@@ -1,0 +1,158 @@
+#main_footerSection
+{
+    background-color:black;
+    padding-top:5px;
+    text-align:center;
+    margin:0 auto;
+    color:white;
+}
+#footer_header
+{
+    padding-top:50px;
+    font-size:22px;
+    font-weight:600;
+}
+#footer_desc
+{
+    padding-top:20px;
+    color:rgb(151, 148, 148);
+    font-size:12px;
+}
+#footer_conditions
+{
+    padding-top:20px;
+    color:rgb(151, 148, 148);
+    font-size:12px;
+    line-height:25px;
+}
+#footer_conditions span
+{
+    border-bottom:1px solid rgb(255, 255, 255);
+    color:white;
+    cursor:pointer;
+}
+#footer_conditions span:hover
+{
+    color:rgb(255, 115, 0);
+    border-bottom:1px solid rgb(255, 115, 0);
+}
+#footer_mainForm
+{
+    padding-top:40px;
+}
+#email_label
+{
+    color:white;
+    font-size:14px;
+    position:relative;
+    right:150px;
+}
+#email
+{
+    margin-top:20px;
+    margin-bottom:40px;
+    width:25%;
+    height:30px;
+    outline:none;
+    border:none;
+    border-bottom:1px solid white;
+    background-color:black;
+    color:white;
+}
+#country_label
+{
+    color:white;
+    font-size:14px;
+    position:relative;
+    right:105px;
+}
+#country
+{
+    margin-top:20px;
+    width:25%;
+    height:30px;
+    outline:none;
+    border:none;
+    border-bottom:1px solid white;
+    background-color:black;
+    color:white;
+    font-size:12px;
+}
+#footer_submitButton
+{
+    margin-top:40px;
+    width:100px;
+    height:40px;
+    text-align:center;
+    font-size:16px;
+    background-color:black;
+    color:rgb(151, 148, 148);
+    border:1px solid rgb(151, 148, 148);
+    cursor:pointer;
+}
+#footer_submitButton:hover
+{
+    background-color:white;
+    color:black;
+}
+#footer_socialMedia
+{
+    padding-top:80px;
+    padding-bottom:20px;
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    text-align:center;
+}
+#footer_socialMedia img
+{
+    filter:invert(100%)contrast(100%)brightness(60%);
+    cursor:pointer;
+}
+#footer_socialMedia img:hover
+{
+    filter:invert(100%)contrast(200%)brightness(100%)
+}
+#twitter_img
+{
+    position:relative;
+    bottom:2px;
+    right:2px;
+}
+#linkdin_img
+{
+    position:relative;
+    bottom:2px;
+    right:5px;
+}
+#youtube_img
+{
+    position:relative;
+    bottom:3px;
+    right:10px;
+}
+
+@media screen and (min-width:0px) and (max-width:950px){
+    #main_footerSection
+    {
+        display:block;
+        background-color:black;
+        padding-top:5px;
+        text-align:center;
+        margin:0 auto;
+        color:white;
+    }
+        #footer_desc
+    {
+        padding-top:20px;
+        color:rgb(151, 148, 148);
+        font-size:12px;
+        width:80%;
+        margin:0 auto;
+        line-height:20px;
+    }
+    #country,#email
+    {
+        width:65%;
+    }
+}

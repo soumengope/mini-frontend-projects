@@ -1,0 +1,775 @@
+:root
+{
+    ---search_bgColor : rgba(250, 238, 66, 0.89);
+}
+body,*,*::after,*::before
+{
+    padding:0;
+    margin:0;
+}
+body
+{
+    box-sizing: border-box;
+    background-color: rgb(177, 189, 196);
+}
+.desktop_header
+{
+    display:none;
+}
+
+/* Starting to mobile header */
+.main_mobHeader{background-color:black; color:white;}
+
+.mob_first
+{
+    display:grid;
+    grid-template-columns: repeat(8,1fr);
+    gap:0.5rem;
+    padding-top:1rem;
+}
+.hamburg_menu
+{
+    margin: 0 auto;
+}
+.hamburg_menu div
+{
+    width:35px;
+    height:3px;
+    background-color:white;
+}
+.hamburg_menu div+div
+{
+    margin-top:0.5rem;
+}
+.amz_logo
+{
+    grid-column: 2/6;
+    padding-left:5%;
+    position:relative;
+    top:1px;
+}
+.amz_logo img
+{
+    width:90px;
+    height:32px;
+    filter:invert(100%);
+}
+.sign_prof
+{
+    grid-column:6/8;
+    display:flex;
+    justify-content:center;
+    gap:0.5rem;
+}
+.sign_in
+{
+    font-size:0.7rem;
+}
+.profile img
+{
+    width:30px;
+    height:25px;
+    position:relative;
+    bottom:5px;
+    filter:invert(100%);
+}
+.cart
+{
+    margin: 0 auto;
+    position: relative;
+    bottom: 7px;
+}
+.cart img
+{
+    width:40px;
+    height:30px;
+    filter:invert(100%);
+}
+
+.mob_second
+{
+    width:95%;
+    margin:0 auto;
+    margin-top:0.5rem;
+    display:grid;
+    grid-template-columns: repeat(10,1fr);
+    gap:0.5rem;
+}
+.search
+{
+    grid-column: 1/9;
+}
+.search input
+{
+    width:100%;
+    height:42px;
+    padding-left:1rem;
+    border:none;
+    outline:none;
+}
+.mob_searchBtn
+{
+    position: relative;
+    right:0.4rem;
+    background-color:  rgb(223, 223, 67);
+    width:100%;
+    grid-column: 9/11;
+    align-items: center;
+    cursor:pointer;
+}
+.mob_searchBtn img
+{
+    width:35px;
+    height:25px;
+    position:relative;
+    top:20%;
+    left:25%;
+    filter:invert(100%);
+}
+
+.mob_third
+{
+    margin-top:1rem;
+}
+.navigation
+{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap:1rem;
+    padding:0 1rem;
+}
+.navigation li
+{
+    list-style:none;
+}
+@media (max-width:275px){
+    .navigation li
+    {
+        font-size:0.8rem;
+    }
+    .mob_searchBtn img
+    {
+        width:30px;
+        left:15%;
+    }
+}
+.mob_fourth
+{
+    margin-top:1rem;
+}
+.deliver_loc
+{
+    display:flex;
+    gap:0.5rem;
+    padding:0.6rem;
+    padding-bottom: 1rem;
+}
+.deliver_loc img
+{
+    width:16px;
+    height:18px;
+    filter:invert(100%);
+}
+
+.carousel_showCase
+{
+    position: relative;
+}
+.prev img, .next img
+{
+    width:30px;
+    height:40px;
+}
+.showcaseImgs_lists img{
+    width:100%;
+    height:auto;
+}
+.showcaseImgs_lists
+{
+    height:fit-content;
+}
+.prev img
+{
+    transform:rotate(180deg);
+    position:absolute;
+    top:40%;
+    left:5%;
+}
+.next img
+{
+    position:absolute;
+    top:40%;
+    right:5%;  
+}
+
+.top_gadgetMain
+{
+    margin:0;
+    padding:0;
+    position: relative;
+    bottom:0.5rem;
+}
+.top_gadgetList_main
+{
+    width:95%;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    justify-items:center;
+    gap:1rem;
+    text-align:center;
+}
+
+.top_gadgetList_main > div
+{
+    background-color:rgb(255, 255, 255);
+    color:black;
+    padding: 0.5rem 1rem;
+    position:relative;
+    bottom:2rem;
+    width:80%;
+    box-shadow:2px 4px 8px black;
+}
+
+.top_gadgetImg img
+{
+    width:100%;
+    height:min(100px);
+    border-radius:10%;
+}
+.top_gadgetHeader
+{
+    padding-bottom:0.5rem;
+    height:min(50px,100px);
+}
+
+
+.mostWatched_moviesMain
+{
+    background-color: white;
+    padding-bottom:0.5rem;
+}
+.mostwatched_moviesHeader
+{
+    font-size:min(1rem, 2rem);
+    text-align: center;
+    padding:1rem 0.5rem;
+}
+.mostWatched_moviesLists 
+{
+    display: flex;
+    overflow: scroll;
+    gap:1rem;
+    padding: 0.5rem;
+}
+.mostWatched_moviesLists > div
+{
+    flex-basis: 100%;
+    box-shadow:2px 4px 8px black;
+    border-radius: 10%;
+}
+.mostWatched_moviesLists > div>img
+{
+    border-radius: 10%;
+}
+
+.topTrend_control
+{
+    width:98%;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-items: center;
+    gap:0.5rem;
+    padding:1.5rem 0rem;
+}
+.topTrendDivs img{width:100%;height:100%;}
+.topTrend_control > div
+    {
+        background-color: white;
+        color:black;
+        padding-bottom:1rem;
+        box-shadow:2px 4px 8px black;
+    }
+.topTrend_itemLists1
+{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:1rem;
+}
+.topTrend_header
+{
+    min-height:3rem;
+    font-size:1rem;
+    padding-top:1rem;
+    padding-left:0.2rem;
+}
+.topTrend_para
+{
+    font-size:1.1rem;
+    padding-top:0.5rem;
+    padding-left:0.2rem;
+}
+.topTrend_para1
+{
+    font-size:1.1rem;
+    padding-top:1rem;
+    padding-left:0.2rem;
+}
+
+
+.bookStore_main
+{
+    background-color: white;
+    color:black;
+    padding:2rem 0.5rem;
+}
+.bookStore_control
+{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-items: center;
+    gap:1rem;
+}
+.bookStore_control>div
+{
+    box-shadow:2px 4px 8px black;
+}
+.bookStore_control img
+{
+    width:100%;
+    height:100%;
+}
+.bookStore_header
+{
+    min-height:3rem;
+    padding-left:0.2rem;
+}
+
+
+.footer_conterol
+{
+    color:white;
+    background-color: rgba(27, 31, 37, 0.815);
+}
+.backTotop
+{
+    background-color: rgba(56, 72, 97, 0.815);
+    padding:1rem 0.5rem;
+    text-align:center;
+}
+.footerLists_main
+{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    justify-items: center;
+    padding:1.5rem 0rem;
+}
+.remove_mob
+{
+    display:none;
+}
+.footer_lists
+{
+    list-style: none;
+    line-height: 1.7rem;
+}
+.footer_header
+{
+    padding-bottom:1rem;
+    font-size:0.9rem;
+}
+.footer_bottom 
+{
+    display:flex;
+    gap:2rem;
+    justify-content: center;
+    background-color:rgba(56, 72, 97, 0.815);
+    padding:0.8rem 0.5rem;
+    position:relative;
+    top:0.3rem;
+}
+.footer_bottom img
+{
+    width:70px;
+    filter:invert(100%);
+}
+
+/* humburg section control */
+.humburg_mobSection_control{display:none;}
+.humburg_moSection_hum
+{
+    position:absolute;
+    right:1rem;
+    top:2rem;
+}
+.humburg_moSection_hum div
+{
+    width:40px;
+    height:5px;
+    border-radius: 100%;
+    background-color: rgb(252, 0, 0);
+}
+.humburg_moSection_hum div+div
+{
+    margin-top:0.5rem;
+}
+.humburg_moSection_div1
+{
+    position:relative;
+    transform: rotate(45deg);
+    bottom:0.3rem;
+}
+.humburg_moSection_div2
+{
+    position:relative;
+    transform: rotate(-45deg);
+    bottom:1.1rem;
+}
+.humburg_mobSection_lists
+{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%, -50%);
+    line-height:4rem;
+    font-size: 1.5rem;
+}
+
+
+
+@media(min-width:500px){
+    .bookStore_control
+    {
+        grid-template-columns: repeat(4,1fr);
+    }
+    .bookStore_header
+    {
+        min-height:3rem;
+        padding-left:0.2rem;
+        text-align:center;
+        font-size:1.2rem;
+        padding-bottom:1rem;
+    }
+}
+
+@media (min-width:865px){
+    .main_mobHeader
+    {
+        display:none;
+    }
+    .desktop_header
+    {
+        display:block;
+    }
+
+    .desktop_first
+    {
+        align-items:center;
+        background-color: black;
+        height:50px;
+        color:white;
+        display: grid;
+        grid-template-columns: repeat(10,1fr);
+    }
+
+    .amazonLogo img
+    {
+        width:95px;
+        height:30px;
+        margin-left:0.5rem;
+        filter:invert(100%);
+    }
+
+    .del_addr
+    {
+        margin:0 auto;
+    }
+    .del_to p
+    {
+        margin-left:1.3rem;
+        font-size: 0.7rem;
+    }
+    .del_imgLoc
+    {
+        display:flex;
+    }
+    .del_img img
+    {
+        width:15px;
+        height:15px;
+        position:relative;
+        left:0.2rem;
+        filter:invert(100%);
+    }
+    .del_loc p
+    {
+        margin-left:0.3rem;
+        font-size: 0.9rem;
+    }
+
+    .search_main
+    {
+        grid-column:3/7;
+        display:grid;
+        grid-template-columns:repeat(11,1fr);
+        gap:0rem;
+        align-items: center;
+    }
+    .search_all
+    {
+        width:100%;;
+        padding: 0 1rem;
+        background-color: rgb(128, 125, 125);
+    }
+    .search_all p
+    {
+        position:relative;
+        top:0.4rem;
+        left:0.4rem;
+        color:black;
+    }
+    .search_main >div{height:2rem;}
+    .search_inp
+    {
+        grid-column:2/11;
+    }
+    .search_inp input
+    {
+        width:100%;
+        border:none;
+        height:2rem;
+        padding-left:0.5rem;
+        outline:none;
+    }
+    .search_btn 
+    {
+        background-color: rgb(233, 233, 68);
+        width:100%;
+        padding:0 0.5rem;
+        cursor: pointer;
+    }
+    .search_btn img
+    {
+        width:20px;
+        height:20px;
+        position:relative;
+        top:0.4rem;
+        left:0.6rem;
+        filter:invert(100%);
+    }
+
+    .lang
+    {
+        margin: 0 auto;
+    }
+
+    .signIn_main p
+    {
+        font-size:0.8rem;
+    }
+
+    .retOrd_main
+    {
+        margin:0 auto;
+    }
+    .retOrd_main p
+    {
+        font-size: 0.8rem;
+    }
+
+    .cart_main
+    {
+        display:flex;
+        align-items:center;
+        justify-content: right;
+        padding-right:10%;
+    }
+    .cart_logo img
+    {
+        width:40px;
+        height:35px;
+        filter:invert(100%);
+    }
+
+    .desktop_second{
+        background-color:rgb(22, 22, 22);
+        padding:1rem 0.5rem;
+        color:white;
+        display:flex;
+    }
+    .humburg_desk
+    {
+        display: flex;
+        gap:0.5rem;
+    }
+    .humburg_all
+    {
+        font-size:1.2rem;
+        padding-top:0.2rem;
+    }
+    .humburg_logo div
+    {
+        width:30px;
+        height:3px;
+        background-color:white;
+    }
+    .humburg_logo div+div
+    {
+        margin-top:0.4rem;
+    }
+    .nav_lists
+    {
+        display: flex;
+        gap:1rem;
+        padding-left:1.5rem;
+    }
+    .nav_lists li 
+    {
+        list-style: none;
+        font-size: 1.2rem;
+        padding-top:0.2rem;
+    }
+
+    
+    .topTrend_control
+    {
+        width:99%;
+        margin:0 auto;
+        display:grid;
+        grid-template-columns: repeat(4,1fr);
+        justify-items: center;
+        gap:0.5rem;
+        padding:1.5rem 0rem;
+    }
+    .topTrendDivs img{width:100%;height:100%;}
+    .topTrend_control > div
+    {
+        background-color: white;
+        color:black;
+        padding-bottom:0.5rem;
+        box-shadow:2px 4px 8px black;
+    }
+    .topTrend_itemLists1
+    {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap:1rem;
+    }
+    .topTrend_itemLists1 img
+    {
+        padding-top:0.5rem;
+    }
+    .topTrend_header
+    {
+        min-height:3rem;
+        font-size:1rem;
+        padding-top:1rem;
+        padding-left:0.2rem;
+    }
+    .topTrend_para
+    {
+        font-size:1.1rem;
+        padding-top:0.5rem;
+        padding-left:0.2rem;
+    }
+    .topTrend_para1
+    {
+        font-size:1.1rem;
+        padding-top:1rem;
+        padding-left:0.2rem;
+    }
+
+
+    .footer_conterol
+    {
+        color:white;
+        background-color: rgba(27, 31, 37, 0.815);
+    }
+    .backTotop
+    {
+        background-color: rgba(56, 72, 97, 0.815);
+        padding:1rem 0.5rem;
+        text-align:center;
+    }
+    .footerLists_main
+    {
+        display:grid;
+        grid-template-columns: repeat(4,1fr);
+        justify-content: center;
+        justify-items: center;
+        padding:1.5rem 0rem;
+    }
+    .footer_lists
+    {
+        list-style: none;
+        line-height: 1.7rem;
+    }
+    .footer_header
+    {
+        padding-bottom:1rem;
+    }
+    .footer_bottom 
+    {
+        display:flex;
+        gap:2rem;
+        justify-content: center;
+        background-color:rgba(56, 72, 97, 0.815);
+        padding:0.8rem 0.5rem;
+        position:relative;
+        top:0.3rem;
+    }
+    .footer_bottom img
+    {
+        width:80px;
+        filter:invert(100%);
+        position:relative;
+        top:3px;
+    }
+    .remove_mob
+    {
+        display:block;
+    }
+    
+}
+
+@media (min-width:856px){
+    .top_gadgetMain
+    {
+        position: relative;
+        bottom:1rem;
+    }
+    .top_gadgetList_main
+    {
+        width:90%;
+        grid-template-columns:repeat(4,1fr);
+        justify-items: center;
+        gap:2rem;
+        text-align:center;
+    }
+    .top_gadgetList_main > div
+    {
+        bottom:5rem;
+    }
+    .top_gadgetImg img
+    {
+        height:min(150px);
+        border-radius:10%;
+    }
+    .top_gadgetHeader
+    {
+        padding-bottom:0.5rem;
+        font-size: clamp(1.2rem, 10vw, 1.rem);
+    }
+}
+
+@media (min-width:1024px){
+    .mostWatched_moviesLists 
+    {
+        overflow: hidden;
+        gap:1rem;
+        padding: 0.8rem;
+    }
+}

@@ -1,0 +1,155 @@
+
+#main_navigation
+{
+    width:100%;
+    display:flex;
+    justify-content: space-around;
+    padding-top:1rem;
+    background-color:black;
+    color:white;
+    font-size:12px;
+    padding-bottom:15px;
+    padding-top:15px;
+    position:-webkit-sticky;
+    position:sticky;
+    top:0;
+    z-index:1;
+}
+#nav_lists
+{
+    display:flex;
+    gap:1.2rem;
+    position:relative;
+    top:10px;
+    letter-spacing:1px;
+}
+#nav_lists a
+{
+    text-decoration:none;
+    color:white;
+}
+#nav_lists a:hover
+{
+    color:rgb(255, 115, 0);
+}
+#nav_logo img
+{
+    width:200px;
+}
+#nav_logo img:hover
+{
+    cursor:pointer;
+}
+#nav_rightSection
+{
+    display:flex;
+    gap:1.5rem;
+}
+#nav_logo img,#nav_userLogo
+{
+    filter:brightness(100%)contrast(200%)sepia(100%)grayscale(100%)invert(100%)
+}
+#nav_userLogo
+{
+    position:relative;
+    top:2px;
+}
+#nav_userLogo:hover
+{
+    cursor:pointer;
+}
+#nav_logo img
+{
+    position:relative;
+    top:10px;
+    right:50px;
+}
+#nav_store
+{
+    border:1px solid white;
+    padding:10px;
+    padding-bottom:5px;
+    cursor:pointer;
+}
+#nav_store:hover
+{
+    background-color:white;
+    color:black;
+}
+#span_view
+{
+    display:none;
+}
+@media screen and (min-width:0px) and (max-width:950px){
+    #span_view
+    {
+        display:block;
+        padding-top:20px;
+        cursor:pointer;
+    }
+    #nav_logo
+    {
+        margin:0 auto;
+    }
+    #span_view div
+    {
+        width:50px;
+        height:5px;
+        background-color:white;
+        text-align:center;
+        margin:6px auto;
+    }
+    #main_navigation
+    {
+        width:100%;
+        display:block;
+        position:relative;
+        text-align:center;
+        padding-bottom:50px
+    }
+    #nav_lists
+    {
+        display:none;
+        gap:1.2rem;
+        position:static;
+        top:0px;
+        padding-top:20px;
+        font-size:13px;
+    }
+    #nav_lists div
+    {
+        padding-top:15px;
+    }
+    #nav_logo img
+    {
+        max-width:60%;
+
+    }
+    #nav_rightSection
+    {
+        display:none;
+        gap:0rem;
+    }
+    #nav_userLogo
+    {
+        position:static;
+        top:0px;
+        padding-bottom:10px;
+        padding-top:20px;
+    }
+    #nav_logo img
+    {
+        position:static;
+        top:0px;
+        right:0px;
+    }
+    #nav_store
+    {
+        border:1px solid white;
+        padding:10px;
+        padding-bottom:10px;
+        cursor:pointer;
+        max-width:50%;
+        margin:0 auto;
+    }
+}
